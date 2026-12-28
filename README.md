@@ -100,6 +100,7 @@
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Vaibhavsaini14/DSA/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/Vaibhavsaini14/DSA/tree/master/0027-remove-element) |
 | [0039-combination-sum](https://github.com/Vaibhavsaini14/DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Vaibhavsaini14/DSA/tree/master/0040-combination-sum-ii) |
@@ -287,6 +288,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Vaibhavsaini14/DSA/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/Vaibhavsaini14/DSA/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Vaibhavsaini14/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/Vaibhavsaini14/DSA/tree/master/0042-trapping-rain-water) |
@@ -415,6 +417,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Vaibhavsaini14/DSA/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/Vaibhavsaini14/DSA/tree/master/0049-group-anagrams) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Vaibhavsaini14/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0349-intersection-of-two-arrays](https://github.com/Vaibhavsaini14/DSA/tree/master/0349-intersection-of-two-arrays) |
