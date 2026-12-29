@@ -4,6 +4,7 @@
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Vaibhavsaini14/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/Vaibhavsaini14/DSA/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Vaibhavsaini14/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/Vaibhavsaini14/DSA/tree/master/0032-longest-valid-parentheses) |
@@ -292,6 +293,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Vaibhavsaini14/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/Vaibhavsaini14/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Vaibhavsaini14/DSA/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/Vaibhavsaini14/DSA/tree/master/0027-remove-element) |
@@ -313,6 +315,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Vaibhavsaini14/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/Vaibhavsaini14/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Vaibhavsaini14/DSA/tree/master/0042-trapping-rain-water) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Vaibhavsaini14/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -726,4 +729,8 @@
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/Vaibhavsaini14/DSA/tree/master/0523-continuous-subarray-sum) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Vaibhavsaini14/DSA/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
