@@ -325,6 +325,7 @@
 | [0907-sum-of-subarray-minimums](https://github.com/Vaibhavsaini14/DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/Vaibhavsaini14/DSA/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [3638-maximum-balanced-shipments](https://github.com/Vaibhavsaini14/DSA/tree/master/3638-maximum-balanced-shipments) |
+| [3751-total-waviness-of-numbers-in-range-i](https://github.com/Vaibhavsaini14/DSA/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 ## Data Stream
 |  |
 | ------- |
@@ -385,6 +386,7 @@
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Vaibhavsaini14/DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Vaibhavsaini14/DSA/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Vaibhavsaini14/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3751-total-waviness-of-numbers-in-range-i](https://github.com/Vaibhavsaini14/DSA/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3870-count-commas-in-range](https://github.com/Vaibhavsaini14/DSA/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Vaibhavsaini14/DSA/tree/master/3871-count-commas-in-range-ii) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Vaibhavsaini14/DSA/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -674,6 +676,7 @@
 | [2778-sum-of-squares-of-special-elements](https://github.com/Vaibhavsaini14/DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Vaibhavsaini14/DSA/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Vaibhavsaini14/DSA/tree/master/3483-unique-3-digit-even-numbers) |
+| [3751-total-waviness-of-numbers-in-range-i](https://github.com/Vaibhavsaini14/DSA/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 ## Binary Lifting
 |  |
 | ------- |
